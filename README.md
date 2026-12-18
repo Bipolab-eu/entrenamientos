@@ -51,7 +51,10 @@ Los archivos repetidos no se duplican.
 En Mac, en `~/Library/Application Support/Entrenamientos/`. En Windows, en `%APPDATA%\Entrenamientos\`. Desde el menú **Archivo → Mostrar la base de datos** puedes abrir esa carpeta.
 
 **¿Necesito internet?**
-No, salvo para el fondo del mapa (las calles), que viene de OpenStreetMap.
+No, salvo para el fondo del mapa (las calles), que viene de OpenStreetMap, y para comprobar si hay versiones nuevas.
+
+**¿Cómo actualizo la app?**
+Desde la versión 1.1, la app te avisa con una barra en la parte de arriba cuando hay una versión nueva. Pulsa **Descargar** e instálala igual que la primera vez; tus entrenamientos se conservan. También puedes comprobarlo a mano en el menú **Entrenamientos → Buscar actualizaciones…** (Mac) o **Ayuda → Buscar actualizaciones…** (Windows). Para comprobarlo, la app solo consulta GitHub; no envía ningún dato tuyo.
 
 **¿Cómo desinstalo la app?**
 En Mac, arrastra la app de Aplicaciones a la Papelera (y, si quieres borrar también tus datos, la carpeta indicada arriba). En Windows, desde **Configuración → Aplicaciones**.
