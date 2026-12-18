@@ -1,0 +1,61 @@
+# Entrenamientos
+
+Una app para ver tus entrenamientos de Garmin en tu ordenador. Importa tus archivos `.fit` y verás cada actividad con su distancia, ritmo, frecuencia cardiaca, el tiempo en cada zona, gráficas y el mapa del recorrido.
+
+Tus datos se quedan en tu ordenador: la app no los envía a ningún sitio.
+
+## Descargar
+
+Descarga la última versión en **[Releases](https://github.com/Bipolab-eu/entrenamientos/releases/latest)**:
+
+| Sistema | Archivo |
+|---|---|
+| Mac (Intel y Apple Silicon) | `Entrenamientos-x.y.z-mac.dmg` |
+| Windows 10 y 11 (64 bits) | `Entrenamientos-x.y.z-windows.exe` |
+
+## Instalar en Mac
+
+1. Abre el archivo `.dmg` descargado y arrastra **Entrenamientos** a la carpeta **Aplicaciones**.
+2. Abre la app desde Aplicaciones. La primera vez, macOS dirá que no puede comprobar que la app esté libre de software malicioso, porque la app no está firmada por Apple. Pulsa **Aceptar** (o **Hecho**).
+3. Ve a **Ajustes del Sistema → Privacidad y seguridad**. Baja hasta el final: verás un mensaje sobre «Entrenamientos». Pulsa **Abrir igualmente** y confirma con tu contraseña.
+4. Vuelve a abrir la app y pulsa **Abrir**.
+
+Solo hay que hacerlo la primera vez.
+
+> Si al abrirla aparece «Entrenamientos está dañado y no puede abrirse», abre la app **Terminal** y ejecuta:
+> ```
+> xattr -cr /Applications/Entrenamientos.app
+> ```
+> y vuelve a abrirla.
+
+## Instalar en Windows
+
+1. Ejecuta el archivo `.exe` descargado.
+2. Windows mostrará «Windows protegió su PC», porque la app no tiene firma digital. Pulsa **Más información** y después **Ejecutar de todas formas**.
+3. Sigue el asistente de instalación.
+
+## Cómo se usa
+
+1. Descarga tus actividades de **Garmin Connect** (web): abre una actividad → icono ⚙️ → **Exportar archivo original**. Se descarga un `.zip`; descomprímelo para obtener el archivo `.fit`.
+2. Importa el `.fit` en la app de cualquiera de estas formas:
+   - arrástralo a la ventana;
+   - pulsa **Importar actividad**;
+   - o cópialo en la carpeta **Documentos/Entrenamientos FIT**: lo que pongas ahí se importa solo.
+3. Para afinar las zonas de frecuencia cardiaca, escribe tu FC máxima en la casilla que hay debajo de la cinta de zonas.
+
+Los archivos repetidos no se duplican.
+
+## Preguntas frecuentes
+
+**¿Dónde se guardan mis datos?**
+En Mac, en `~/Library/Application Support/Entrenamientos/`. En Windows, en `%APPDATA%\Entrenamientos\`. Desde el menú **Archivo → Mostrar la base de datos** puedes abrir esa carpeta.
+
+**¿Necesito internet?**
+No, salvo para el fondo del mapa (las calles), que viene de OpenStreetMap.
+
+**¿Cómo desinstalo la app?**
+En Mac, arrastra la app de Aplicaciones a la Papelera (y, si quieres borrar también tus datos, la carpeta indicada arriba). En Windows, desde **Configuración → Aplicaciones**.
+
+## Licencia
+
+© 2026 Bentagai Umpiérrez. Todos los derechos reservados. Puedes usar la app gratis para uso personal; no está permitido copiarla, modificarla ni redistribuirla. Consulta el archivo de licencia incluido en la app.
