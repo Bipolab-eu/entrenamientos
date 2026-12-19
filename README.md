@@ -57,7 +57,15 @@ No, salvo para el fondo del mapa (las calles), que viene de OpenStreetMap, y par
 Desde la versión 1.1, la app te avisa con una barra en la parte de arriba cuando hay una versión nueva. Pulsa **Descargar** e instálala igual que la primera vez; tus entrenamientos se conservan. También puedes comprobarlo a mano en el menú **Entrenamientos → Buscar actualizaciones…** (Mac) o **Ayuda → Buscar actualizaciones…** (Windows). Para comprobarlo, la app solo consulta GitHub; no envía ningún dato tuyo.
 
 **¿Cómo desinstalo la app?**
-En Mac, arrastra la app de Aplicaciones a la Papelera (y, si quieres borrar también tus datos, la carpeta indicada arriba). En Windows, desde **Configuración → Aplicaciones**.
+Al desinstalar se borran la app **y todos tus datos** (entrenamientos importados y ajustes). No se puede deshacer.
+
+- **Mac:** usa el menú **Entrenamientos → Desinstalar Entrenamientos…**. La app se mueve a la Papelera y se borran tus datos. Si marcas la casilla, se borran también los archivos `.fit` de la carpeta vigilada; si no, se conservan.
+  > Importante: si en lugar de eso arrastras la app a la Papelera, macOS no avisa a la app y **tus datos se quedan** en `~/Library/Application Support/Entrenamientos/`. Para borrarlos, borra esa carpeta a mano (en el Finder: **Ir → Ir a la carpeta…** y pega la ruta).
+- **Windows:** desde **Configuración → Aplicaciones → Entrenamientos → Desinstalar**, o desde el menú **Ayuda → Desinstalar Entrenamientos…** de la app.
+
+En los dos casos, los archivos `.fit` de la carpeta vigilada se conservan (en Mac, salvo que marques la casilla), y la carpeta *Documentos/Entrenamientos FIT* se borra solo si está vacía.
+
+Al **actualizar** a una versión nueva no se borra nada.
 
 ## Licencia
 
